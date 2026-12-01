@@ -20,3 +20,46 @@
 [[edge_functions]]
   function = "indexing-host-guard"
   path = "/*"
+
+# Keep direct service matches ahead of the homepage fallback.
+[[redirects]]
+  from = "/service-page/musculoskeletal-physiotherapy-port-augusta"
+  to = "/musculoskeletal-physiotherapy-port-augusta/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/service-page/sports-physiotherapy-port-augusta"
+  to = "/sports-physiotherapy-port-augusta/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/service-page/dizziness-balance-physiotherapy-port-augusta"
+  to = "/dizziness-balance-physiotherapy-port-augusta/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/service-page/workplace-injury-physiotherapy-port-augusta"
+  to = "/workplace-injury-physiotherapy-port-augusta/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/service-page/geriatric-physiotherapy-port-augusta"
+  to = "/geriatric-physiotherapy-port-augusta/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/service-page"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/service-page/*"
+  to = "/"
+  status = 301
+  force = true
