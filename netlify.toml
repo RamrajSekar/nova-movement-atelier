@@ -6,6 +6,7 @@
   NODE_VERSION = "22"
   SERVICE_PAGES_ENABLED = "true"
   INDEXING_ENABLED = "false"
+  BOOKING_URL = "https://nova-movement-atelier.au5.cliniko.com/bookings"
 
 [context.production.environment]
   INDEXING_ENABLED = "true"
@@ -16,6 +17,8 @@
 
 [context.branch-deploy.environment]
   INDEXING_ENABLED = "false"
+  # Only builds from the dev branch use this test URL.
+  BOOKING_TEST_URL = "https://visitdraft-frontend-git-dev-ramraj-sekars-projects.vercel.app/book#website=fivrt1HcX8yHrfG673Zs9bQmi_0zA2FcyLrblsS68X0"
 
 [[edge_functions]]
   function = "indexing-host-guard"

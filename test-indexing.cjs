@@ -9,7 +9,7 @@ async function main() {
   assert(!isProductionHost('novamovementatelier.com.au.example.com'));
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'nova-indexing-'));
   // Work only in a fresh temporary directory; never mutate the checkout/build under review.
-  for (const name of ['src', 'templates', 'build.cjs', 'build-seo.cjs', 'seo-config.cjs', 'render-certificates.cjs', 'certificates.json', 'service-content.json', 'vestibular-page.json', 'site-settings.json']) {
+  for (const name of ['src', 'templates', 'build.cjs', 'build-seo.cjs', 'seo-config.cjs', 'render-certificates.cjs', 'certificates.json', 'service-content.json', 'vestibular-page.json', 'site-settings.json', '.env.example']) {
     fs.cpSync(path.join(__dirname, name), path.join(root, name), { recursive: true });
   }
   const home = path.join(root, 'src/index.html');
@@ -27,7 +27,7 @@ async function main() {
   ];
   for (const [label, vars, expected] of cases) {
     const env = { ...process.env };
-    for (const key of ['CONTEXT', 'SITE_URL', 'URL', 'DEPLOY_PRIME_URL', 'INDEXING_ENABLED']) delete env[key];
+    for (const key of ['CONTEXT', 'BRANCH', 'SITE_URL', 'URL', 'DEPLOY_PRIME_URL', 'INDEXING_ENABLED']) delete env[key];
     Object.assign(env, vars);
     assert.equal(indexingPolicy(env).indexing, expected);
     execFileSync(process.execPath, ['build.cjs'], { cwd: root, env, stdio: 'pipe' });

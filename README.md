@@ -28,7 +28,13 @@ Build settings:
 
 The flags are defined in `netlify.toml`. Change them there and push a commit to trigger a deployment.
 
-Before public launch: complete mobile/browser QA, have the clinic approve copy and image usage, and review redirects. The booking buttons currently open the clinic's existing Cliniko service.
+Before public launch: complete mobile/browser QA, have the clinic approve copy and image usage, and review redirects.
+
+## Booking links
+
+Copy `.env.example` to `.env` to configure `BOOKING_URL` locally. A build without `.env` uses the Cliniko URL in `.env.example`, and a variable set in the build environment takes precedence.
+
+Netlify sets the Cliniko URL in `netlify.toml`. A branch deployment from `dev` uses `BOOKING_TEST_URL` for the VisitDraft test flow. Keep the test link off `main`. To try VisitDraft in a local build, override `BOOKING_URL` with the test URL in `.env`.
 
 ## Source notes
 
