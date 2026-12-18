@@ -20,8 +20,8 @@ const clinicSchema={
  image:origin+'/assets/suren-portrait.webp',
  geo:{'@type':'GeoCoordinates',latitude:-32.4931739,longitude:137.7637276},
  openingHoursSpecification:[
-  {'@type':'OpeningHoursSpecification',dayOfWeek:['Monday','Tuesday','Wednesday','Thursday','Friday'],opens:'17:00',closes:'19:00'},
-  {'@type':'OpeningHoursSpecification',dayOfWeek:'Saturday',opens:'08:00',closes:'11:00'},
+  {'@type':'OpeningHoursSpecification',dayOfWeek:['Monday','Tuesday','Wednesday','Thursday','Friday'],opens:'16:00',closes:'19:00'},
+  {'@type':'OpeningHoursSpecification',dayOfWeek:'Saturday',opens:'08:00',closes:'12:30'},
   {'@type':'OpeningHoursSpecification',dayOfWeek:'Sunday',opens:'00:00',closes:'00:00'}
  ],
  address:{'@type':'PostalAddress',streetAddress:'90 Commercial Road',addressLocality:'Port Augusta',addressRegion:'SA',postalCode:'5700',addressCountry:'AU'}
